@@ -1,0 +1,381 @@
+:root {
+  --primary: #6366f1;
+  --secondary: #e0e7ff;
+  --nav-bg: #f1f5ff;
+  --bg: #f8fafc;
+  --text-dark: #1e293b;
+  --card-bg: #ffffff;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text-dark);
+  scroll-behavior: smooth;
+  padding-top: 70px; /* Space for fixed header */
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background: var(--nav-bg);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+}
+
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+nav a {
+  margin-left: 22px;
+  text-decoration: none;
+  font-weight: 500;
+  color: var(--text-dark);
+  padding: 8px 16px;
+  border-radius: 22px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: 0 10%;
+  background: linear-gradient(135deg, #eef2ff, #fdfcff);
+}
+
+.hero-content {
+  max-width: 760px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+}
+
+.hero-content span {
+  color: var(--primary);
+}
+
+.quote {
+  font-style: italic;
+  color: #475569;
+  margin: 15px 0 25px;
+}
+
+.summary {
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.hero-btns {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 30px;
+  background: var(--primary);
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: opacity 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* SECTIONS */
+section {
+  padding: 90px 10%;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 50px;
+}
+
+h2 i {
+  margin-right: 10px;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+}
+
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.contact-info p {
+  margin: 12px 0;
+  font-size: 1.05rem;
+}
+
+.contact-info i {
+  color: var(--primary);
+  margin-right: 10px;
+}
+
+.contact-info a {
+    text-decoration: none;
+    color: var(--text-dark);
+}
+
+footer {
+  background: #1e293b;
+  color: white;
+  text-align: center;
+  padding: 30px;
+  font-size: 0.95rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+    }
+    nav {
+        margin-top: 10px;
+    }
+    nav a {
+        margin: 0 5px;
+        padding: 5px 10px;
+        font-size: 0.8rem;
+    }
+}
+.contact-info p {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+  font-size: 1.05rem;
+  color: var(--text-dark);
+}
+
+.contact-info i {
+  color: var(--primary);
+  margin-right: 15px;
+  width: 25px; /* Ensures all text starts at the same vertical line */
+  text-align: center;
+  font-size: 1.2rem;
+}
+
+.contact-info a {
+  text-decoration: none;
+  color: var(--primary);
+  transition: 0.3s;
+}
+
+.contact-info a:hover {
+  text-decoration: underline;
+}
+
+.contact-info strong {
+  margin-right: 8px;
+  font-weight: 600;
+}
+#education .card h3 {
+  color: var(--primary);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#education .card p {
+  margin: 5px 0;
+  color: var(--text-dark);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+#education .card i {
+  color: var(--primary);
+  width: 20px;
+  text-align: center;
+}
+.cert-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.cert-item {
+  display: flex;
+  align-items: center;
+  padding: 12px;
+  border-bottom: 1px solid #eef2ff;
+  transition: 0.3s;
+}
+
+.cert-item:last-child {
+  border-bottom: none;
+}
+
+.cert-item:hover {
+  background: var(--secondary);
+  border-radius: 8px;
+  transform: translateX(10px);
+}
+
+.cert-no {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.1rem;
+  margin-right: 20px;
+  min-width: 30px;
+}
+
+.cert-info strong {
+  display: block;
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+.cert-info p {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin: 2px 0 0 0;
+}
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.skills .card h3 {
+  color: var(--primary);
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  border-bottom: 2px solid var(--secondary);
+  padding-bottom: 8px;
+}
+
+.skills ul {
+  list-style: none;
+}
+
+.skills ul li {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+}
+
+.skills ul li::before {
+  content: "▹";
+  color: var(--primary);
+  font-weight: bold;
+  margin-right: 8px;
+}
+
+/* Highlight for the AI section to make it pop */
+.highlight-card {
+  border: 2px solid var(--primary);
+  background: linear-gradient(to bottom right, #ffffff, #f5f3ff) !important;
+}
+/* Experience Styling */
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.company {
+  font-weight: 600;
+  color: var(--primary);
+  margin: 5px 0 15px 0;
+}
+
+.badge {
+  background: var(--secondary);
+  color: var(--primary);
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.exp-points, .project-points {
+  list-style: none;
+  padding-left: 5px;
+}
+
+.exp-points li, .project-points li {
+  margin-bottom: 10px;
+  position: relative;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+.exp-points li::before, .project-points li::before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--primary);
+  font-weight: bold;
+}
+
+/* Project Specifics */
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+}
+
+.project-desc {
+  color: #64748b;
+  margin-bottom: 15px;
+  font-size: 1.1rem;
+}
+
+.tech-stack span {
+  background: #f1f5f9;
+  color: #475569;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  margin-left: 5px;
+  text-transform: uppercase;
+}
